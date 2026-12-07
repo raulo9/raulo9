@@ -36,13 +36,13 @@
      Cada tarjeta mide un tercio del ancho (33,3%) y las tres van pegadas en la misma línea, así suman el mismo ancho que las ventanas de arriba.
      La separación entre tarjetas la llevo dentro de los propios SVG (un margen transparente), porque GitHub no deja poner márgenes con CSS.
      IMPORTANTE: los tres enlaces van en la misma línea, sin comentarios ni espacios entre medias. Si pongo un comentario entre dos tarjetas, GitHub las separa en párrafos distintos y se apilan en vertical. -->
-<a href="https://raulo9.github.io/Cat-logo-de-Videojuegos/"><img src="assets/videojuegos.svg" alt="web-videojuegos" width="33.3%"/></a><a href="https://raulo9.github.io/GTA-V-/galeria.html"><img src="assets/p_adaptable.png" alt="web-adaptable" width="33.3%"/></a><a href="https://raulo9.github.io/GTA-VI/"><img src="assets/p_gtavi.png" alt="web-animada-gta-vi" width="33.3%"/></a>
+<a href="https://raulo9.github.io/Cat-logo-de-Videojuegos/"><img src="assets/videojuegos.png" alt="web-videojuegos" width="33.3%"/></a><a href="https://raulo9.github.io/GTA-V-/galeria.html"><img src="assets/p_adaptable.png" alt="web-adaptable" width="33.3%"/></a><a href="https://raulo9.github.io/GTA-VI/"><img src="assets/p_gtavi.png" alt="web-animada-gta-vi" width="33.3%"/></a>
 
 <br>
 
 <!-- Segunda fila de tarjetas: el proyecto con JavaScript (God of War, en el centro), un "Coming soon" a la izquierda y el proyecto de UFC a la derecha.
      Misma regla que la fila de arriba: las tres en la misma línea, sin comentarios entre medias. -->
-<img src="assets/p_proximamente_1.svg" alt="coming-soon" width="33.3%"/><a href="https://raulo9.github.io/GOW/"><img src="assets/p_gow.png" alt="web-god-of-war" width="33.3%"/></a><a href="https://raulo9.github.io/UFC-Cartelera/"><img src="assets/p_ufc.png" alt="web-ufc-cartelera" width="33.3%"/></a>
+<img src="assets/p_proximamente_1.svg" alt="coming-soon" width="33.3%"/><a href="https://raulo9.github.io/GOW/"><img src="assets/p_gow.png" alt="web-god-of-war" width="33.3%"/></a><a href="https://raulo9.github.io/UFC/"><img src="assets/p_ufc.png" alt="web-ufc-cartelera" width="33.3%"/></a>
 
 <br>
 
