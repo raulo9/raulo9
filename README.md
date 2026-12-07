@@ -42,7 +42,7 @@
 
 <!-- Segunda fila de tarjetas: el proyecto con JavaScript (God of War, en el centro), un "Coming soon" a la izquierda y el proyecto de UFC a la derecha.
      Misma regla que la fila de arriba: las tres en la misma línea, sin comentarios entre medias. -->
-<img src="assets/p_proximamente_1.svg" alt="coming-soon" width="33.3%"/><a href="https://raulo9.github.io/GOW/"><img src="assets/p_gow.png" alt="web-god-of-war" width="33.3%"/></a><a href="https://raulo9.github.io/UFC/"><img src="assets/p_ufc.png" alt="web-ufc-cartelera" width="33.3%"/></a>
+<img src="assets/p_proximamente_1.svg" alt="coming-soon" width="33.3%"/><a href="https://raulo9.github.io/GOW/"><img src="assets/p_gow.png" alt="web-god-of-war" width="33.3%"/></a><a href="https://raulo9.github.io/UFC-/"><img src="assets/p_ufc.png" alt="web-ufc-cartelera" width="33.3%"/></a>
 
 <br>
 
