@@ -40,9 +40,9 @@
 
 <br>
 
-<!-- Segunda fila de tarjetas: el proyecto con JavaScript (God of War, en el centro) y dos "Coming soon" a los lados.
+<!-- Segunda fila de tarjetas: el proyecto con JavaScript (God of War, en el centro), un "Coming soon" a la izquierda y el proyecto de UFC a la derecha.
      Misma regla que la fila de arriba: las tres en la misma línea, sin comentarios entre medias. -->
-<img src="assets/p_proximamente_1.svg" alt="coming-soon" width="33.3%"/><a href="https://raulo9.github.io/GOW/"><img src="assets/p_gow.svg" alt="web-god-of-war" width="33.3%"/></a><img src="assets/p_proximamente_2.svg" alt="coming-soon-2" width="33.3%"/>
+<img src="assets/p_proximamente_1.svg" alt="coming-soon" width="33.3%"/><a href="https://raulo9.github.io/GOW/"><img src="assets/p_gow.svg" alt="web-god-of-war" width="33.3%"/></a><a href="https://raulo9.github.io/UFC-Cartelera/"><img src="assets/p_ufc.svg" alt="web-ufc-cartelera" width="33.3%"/></a>
 
 <br>
 
