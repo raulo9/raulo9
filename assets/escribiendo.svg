@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14">
 <!-- Franja: cuatro comandos que aparecen uno detras de otro -->
 <style>.x{opacity:0;animation:c 16s linear infinite}@keyframes c{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.x{animation:none}.x0{opacity:1}}</style>
+<defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset="0.5" stop-color="#d2a8ff"/><stop offset="1" stop-color="#7ee787"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="839" height="51" rx="8" fill="#0d1117" stroke="#30363d"/>
-<text x="22" y="31" fill="#7ab8ff" font-weight="700">$</text>
-<text class="x x0" style="animation-delay:0s;white-space:pre" x="42" y="31"><tspan fill="#e6edf3">ls ~/proyectos</tspan><tspan x="200" fill="#8b949e">→ </tspan><tspan fill="#c9d1d9">Webs publicadas en GitHub Pages</tspan></text>
-<text class="x x1" style="animation-delay:4s;white-space:pre" x="42" y="31"><tspan fill="#e6edf3">ls ~/stack</tspan><tspan x="200" fill="#8b949e">→ </tspan><tspan fill="#c9d1d9">Frontend · Backend · Bases de datos</tspan></text>
-<text class="x x2" style="animation-delay:8s;white-space:pre" x="42" y="31"><tspan fill="#e6edf3">cat objetivo</tspan><tspan x="200" fill="#8b949e">→ </tspan><tspan fill="#c9d1d9">Eficiencia y mejora continua</tspan></text>
-<text class="x x3" style="animation-delay:12s;white-space:pre" x="42" y="31"><tspan fill="#e6edf3">pwd</tspan><tspan x="200" fill="#8b949e">→ </tspan><tspan fill="#c9d1d9">Madrid, España</tspan></text>
+<text x="22" y="31" fill="#7ee787" font-weight="700">$</text>
+<text class="x x0" style="animation-delay:0s" x="42" y="31"><tspan fill="#79c0ff" font-weight="700">ls ~/proyectos</tspan><tspan x="200" fill="#d2a8ff">→ </tspan><tspan fill="#c9d1d9">Webs publicadas en GitHub Pages</tspan></text>
+<text class="x x1" style="animation-delay:4s" x="42" y="31"><tspan fill="#79c0ff" font-weight="700">ls ~/stack</tspan><tspan x="200" fill="#d2a8ff">→ </tspan><tspan fill="#c9d1d9">Frontend · Backend · Bases de datos</tspan></text>
+<text class="x x2" style="animation-delay:8s" x="42" y="31"><tspan fill="#79c0ff" font-weight="700">cat objetivo</tspan><tspan x="200" fill="#d2a8ff">→ </tspan><tspan fill="#c9d1d9">Eficiencia y mejora continua</tspan></text>
+<text class="x x3" style="animation-delay:12s" x="42" y="31"><tspan fill="#79c0ff" font-weight="700">pwd</tspan><tspan x="200" fill="#d2a8ff">→ </tspan><tspan fill="#c9d1d9">Madrid, España</tspan></text>
 </svg>

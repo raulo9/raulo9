@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14">
-<!-- Cabecera: nombre, puesto y ubicacion -->
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14">
+<!-- Cabecera: nombre, puesto y ubicacion, con un filo de color abajo -->
 <style>.r{opacity:0;animation:f .6s ease forwards}@keyframes f{to{opacity:1}}@media (prefers-reduced-motion:reduce){.r{animation:none;opacity:1}}</style>
-<rect x="0.5" y="0.5" width="839" height="175" rx="8" fill="#0d1117" stroke="#30363d"/>
-<text x="22.0" y="29" fill="#8b949e" font-size="12">~/raulo9</text>
+<defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset="0.5" stop-color="#d2a8ff"/><stop offset="1" stop-color="#7ee787"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="839" height="179" rx="8" fill="#0d1117" stroke="#30363d"/>
+<circle cx="26.0" cy="24.5" r="4" fill="#79c0ff"/>
+<text x="39.0" y="29" fill="#79c0ff" font-size="12" font-weight="700">~/raulo9</text>
 <rect x="0.5" y="44" width="839" height="1" fill="#30363d"/>
 <text class="r" style="animation-delay:0.1s" font-size="38" font-weight="700" x="22" y="100" fill="#e6edf3">Raúl Oliva García</text>
-<text class="r" style="animation-delay:0.3s" font-size="16" x="22" y="132" fill="#c9d1d9">Desarrollador de Aplicaciones Web</text>
-<text class="r" style="animation-delay:0.45s" font-size="13" x="22" y="156" fill="#8b949e">Madrid, España</text>
-<text class="r" style="animation-delay:0.45s" font-size="13" text-anchor="end" x="818" y="156" fill="#8b949e">frontend · backend · bases de datos</text>
+<text class="r" style="animation-delay:0.3s" font-size="16" font-weight="700" x="22" y="132" fill="#79c0ff">Desarrollador de Aplicaciones Web</text>
+<text class="r" style="animation-delay:0.45s" font-size="13" x="22" y="158" fill="#8b949e">Madrid, España</text>
+<text class="r" style="animation-delay:.45s" x="818" y="158" font-size="13" text-anchor="end"><tspan fill="#79c0ff">frontend</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#d2a8ff">backend</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#7ee787">bases de datos</tspan></text>
+<rect x="0.5" y="176" width="839" height="3" fill="url(#gr)" opacity="0.85"/>
 </svg>

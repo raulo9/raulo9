@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14">
 <!-- Pie -->
 
+<defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset="0.5" stop-color="#d2a8ff"/><stop offset="1" stop-color="#7ee787"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="839" height="51" rx="8" fill="#0d1117" stroke="#30363d"/>
-<text x="22" y="31"><tspan fill="#7ab8ff" font-weight="700">$ </tspan><tspan fill="#e6edf3">exit</tspan></text>
-<text font-size="13" text-anchor="end" x="818" y="31" fill="#8b949e">Gracias por la visita</text>
+<text x="22" y="31"><tspan fill="#7ee787" font-weight="700">$ </tspan><tspan fill="#e6edf3">exit</tspan></text>
+<text x="818" y="31" font-size="13" text-anchor="end"><tspan fill="#8b949e">Gracias por la visita · </tspan><tspan fill="#d2a8ff" font-weight="700">Raúl Oliva</tspan></text>
 </svg>
