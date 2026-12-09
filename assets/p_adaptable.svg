@@ -55,7 +55,7 @@
   <!-- Contenido animado -->
   <text class="r" style="animation-delay:0.15s" x="22" y="62">
     <tspan fill="#ff9e00" font-weight="700">$ </tspan>
-    <tspan fill="#ffffff">cat LosSantos.md</tspan>
+    <tspan fill="#ffffff">cat README.md</tspan>
   </text>
   <text class="r" style="animation-delay:0.50s" x="22" y="100" fill="#f3f4f6">Maquetación Mobile First</text>
   <text class="r" style="animation-delay:0.70s" x="22" y="124" fill="#d1d5db">inspirada en GTA V con</text>
