@@ -54,7 +54,7 @@
   <!-- Contenido animado -->
   <text class="r" style="animation-delay:0.15s" x="22" y="62">
     <tspan fill="#ff2a85" font-weight="700">$ </tspan>
-    <tspan fill="#ffffff">cat ViceCity.md</tspan>
+    <tspan fill="#ffffff">cat README.md</tspan>
   </text>
   <text class="r" style="animation-delay:0.50s" x="22" y="100" fill="#ffffff">Web animada de GTA VI</text>
   <text class="r" style="animation-delay:0.70s" x="22" y="124" fill="#b4aec6">con tarjetas 3D, audio</text>
