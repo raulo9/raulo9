@@ -49,7 +49,7 @@
   <circle cx="60" cy="18" r="6" fill="#27c93f" />
 
   <!-- Ruta del proyecto -->
-  <text x="78" y="22" fill="#b4aec6" font-size="11.5">~/proyectos/gta-vi</text>
+  <text x="78" y="22" fill="#b4aec6" font-size="11.5">~/web-animada-gta-vi</text>
 
   <!-- Contenido animado -->
   <text class="r" style="animation-delay:0.15s" x="22" y="62">
