@@ -50,7 +50,7 @@
   <circle cx="60" cy="18" r="6" fill="#27c93f" />
 
   <!-- Ruta del proyecto -->
-  <text x="78" y="22" fill="#9ca3af" font-size="11.5">~/proyectos/gta-v</text>
+  <text x="78" y="22" fill="#9ca3af" font-size="11.5">~/web-adaptable-gta-v</text>
 
   <!-- Contenido animado -->
   <text class="r" style="animation-delay:0.15s" x="22" y="62">
