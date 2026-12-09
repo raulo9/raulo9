@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="108" viewBox="0 0 280 108" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12">
-<style>.r{opacity:0;animation:f .45s ease forwards}@keyframes f{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.r{animation:none;opacity:1}}</style>
-<rect x="0.5" y="0.5" width="279" height="107" rx="10" fill="#0d1117" stroke="#21262d"/>
-<path d="M0.5 36V10.5a10 10 0 0 1 10-10H269.5a10 10 0 0 1 10 10V36z" fill="#0d1117"/>
-<rect x="0.5" y="35.5" width="279" height="1" fill="#21262d"/>
-<text x="22" y="22" fill="#8b949e" font-size="12">linkedin</text>
-<text class="r" style="animation-delay:.15s" x="22" y="58"><tspan fill="#7ab8ff" font-weight="700">raul@madrid</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">open</tspan></text>
-<text class="r" style="animation-delay:.35s" x="22" y="80" font-size="13"><tspan fill="#7ab8ff">→ </tspan><tspan fill="#c9d1d9">linkedin.com/in/raul-oliva</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="92" viewBox="0 0 280 92" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14">
+<!-- Boton de contacto: LinkedIn -->
+<style>.r{opacity:0;animation:f .6s ease forwards}@keyframes f{to{opacity:1}}@media (prefers-reduced-motion:reduce){.r{animation:none;opacity:1}}</style>
+<rect x="0.5" y="0.5" width="273" height="91" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text class="r" style="animation-delay:0.1s" font-size="12" x="22.0" y="36" fill="#8b949e">LinkedIn</text>
+<text class="r" style="animation-delay:0.2s" font-size="13" x="22.0" y="64" fill="#e6edf3">in/raul-oliva</text>
+<text class="r" style="animation-delay:0.2s" font-size="14" text-anchor="end" x="253.5" y="64" fill="#7ab8ff">→</text>
 </svg>
