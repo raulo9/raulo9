@@ -67,7 +67,7 @@
   <!-- Contenido animado -->
   <text class="r" style="animation-delay:0.15s" x="22" y="62">
     <tspan fill="#c1121f" font-weight="700">$ </tspan>
-    <tspan fill="#ffffff">cat NueveReinos.md</tspan>
+    <tspan fill="#ffffff">cat GodOfWar.md</tspan>
   </text>
   <text class="r" style="animation-delay:0.50s" x="22" y="100" fill="#ffffff" font-weight="700">Entregable con JavaScript</text>
   <text class="r" style="animation-delay:0.70s" x="22" y="124" fill="#bdbdbd">God of War (2018)</text>
