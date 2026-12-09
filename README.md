@@ -26,7 +26,7 @@
 
 <br>
 
-<!-- Ventana "ls -l ~/tecnologias": las tecnologías que manejo, con el color de cada lenguaje -->
+<!-- Ventana "ls -l ~/tecnologias": las tecnologías que manejo, con etiquetas neutras por área -->
 <img src="assets/tecnologias.svg" alt="Tecnologías" width="100%"/>
 
 <br>
